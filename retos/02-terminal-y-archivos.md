@@ -22,7 +22,6 @@ los directorios intermedios. No debe haber espacios dentro de las llaves.
 journalctl -b -p err > /home/adminserver1/reto2/logs/errores.txt
 ```
 Resultado: `-- No entries --`, es decir, sin errores desde el arranque.
-```
 
 ## 3. Buscar "Permit" en /etc/ssh
 ```bash
